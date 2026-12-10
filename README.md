@@ -70,5 +70,3 @@ Hard eligibility filters enforce active account status, opted-in volunteer disco
   cd client
   pnpm run test
   ```
-
-See [`DEPLOYMENT.md`](./DEPLOYMENT.md) for Google Cloud Run and MongoDB Atlas deployment instructions.
